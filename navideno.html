@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth h-full bg-[#141414]">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Concierto Navideño “Bicentenario de Bolivia” — Sistema Penitenciario Venezolano</title>
+
+  <meta property="og:title" content="Concierto Navideño “Bicentenario de Bolivia”">
+  <meta property="og:description" content="Presentación de Orquestas y Coros del Sistema del Programa Académico Penitenciario en el Teatro Municipal de Caracas.">
+  <meta property="og:image" content="https://proyectomiranda.org/PORTADAWHATSAPP.jpg">
+  <meta property="og:url" content="https://proyectomiranda.org/navideno.html">
+  <meta property="og:type" content="website">
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            netflixRed: '#E50914',
+            netflixBlack: '#141414',
+            netflixDark: '#181818'
+          },
+          fontFamily: {
+            netflix: ['"Bebas Neue"', 'sans-serif'],
+            body: ['"Plus Jakarta Sans"', 'sans-serif']
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    body {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      background-color: #141414;
+      color: #ffffff;
+      overflow-x: hidden;
+    }
+    .font-netflix { font-family: 'Bebas Neue', sans-serif; letter-spacing: 0.04em; }
+    .glow-red { box-shadow: 0 0 35px -5px rgba(229, 9, 20, 0.55); }
+  </style>
+</head>
+<body class="min-h-full flex flex-col justify-between selection:bg-[#E50914] selection:text-white">
+
+  <header class="fixed top-0 left-0 right-0 z-40 bg-gradient-to-b from-black/95 via-black/60 to-transparent">
+    <div class="max-w-[1700px] mx-auto px-4 sm:px-8 lg:px-12 h-16 sm:h-20 flex items-center justify-between">
+      <div class="flex items-center gap-3 sm:gap-10">
+        <div class="flex items-center gap-2 sm:gap-3">
+          <a href="index.html" class="flex items-center gap-2 text-xs sm:text-sm font-bold text-zinc-200 hover:text-white transition pr-1">
+            <i class="fa-solid fa-arrow-left text-xs"></i>
+            <span class="hidden sm:inline">Proyecto Miranda</span>
+          </a>
+          <div class="h-5 sm:h-6 w-px bg-white/25"></div>
+          <img id="logoSistema" src="SISTEMA.png" alt="El Sistema — PAP" class="h-8 sm:h-11 w-auto object-contain" onerror="probarLogosSistema(this)">
+          <span id="fb-sis" class="hidden text-xs uppercase tracking-widest font-black text-[#E50914]">EL SISTEMA</span>
+          <div class="h-5 sm:h-6 w-px bg-white/25"></div>
+          <img id="logoDA" src="DA.png" alt="Ministerio Penitenciario" class="h-8 sm:h-11 w-auto object-contain" onerror="this.onerror=null; this.src='da.png';">
+        </div>
+
+        <nav class="hidden md:flex items-center gap-5 text-sm font-medium text-zinc-300">
+          <a href="#hero" class="text-white font-bold hover:text-zinc-200 transition">Inicio</a>
+          <a href="#setlist" class="hover:text-zinc-300 transition">Capítulos / Programa</a>
+          <a href="#resena" class="hover:text-zinc-300 transition">Reseña</a>
+        </nav>
+      </div>
+
+      <a id="navYoutubeBtn" href="https://www.youtube.com/watch?v=hWQ7nLqS33o&t=6546s" target="_blank" rel="noopener noreferrer" class="bg-[#E50914] hover:bg-red-700 text-white font-bold px-3.5 sm:px-4 py-1.5 sm:py-2 rounded text-xs uppercase tracking-wider transition active:scale-95 flex items-center gap-1.5 shadow-md">
+        <i class="fa-brands fa-youtube text-sm"></i>
+        <span>Ver en YouTube</span>
+      </a>
+    </div>
+  </header>
+
+  <section id="hero" class="relative w-full min-h-[90vh] sm:h-[100vh] sm:min-h-[600px] flex items-end sm:items-center overflow-hidden isolate pb-14 sm:pb-0">
+    <div class="absolute inset-0 w-full h-full z-0 overflow-hidden pointer-events-none">
+      <video id="heroVideo" autoplay muted loop playsinline webkit-playsinline preload="auto" class="w-full h-full object-cover scale-100">
+        <source src="portadanavideno.mp4" type="video/mp4">
+        <source src="concierto.mp4" type="video/mp4">
+      </video>
+      <div class="absolute inset-0 bg-gradient-to-t from-[#141414] via-[#141414]/70 to-black/40 sm:hidden"></div>
+      <div class="absolute inset-0 bg-gradient-to-r from-black/95 via-black/50 to-transparent hidden sm:block"></div>
+      <div class="absolute inset-x-0 bottom-0 h-40 bg-gradient-to-t from-[#141414] via-[#141414]/80 to-transparent hidden sm:block"></div>
+    </div>
+
+    <div class="relative max-w-[1700px] w-full mx-auto px-4 sm:px-8 lg:px-12 z-10 pt-24 sm:pt-16">
+      <div class="max-w-3xl space-y-3 sm:space-y-4">
+        <div class="flex flex-wrap items-center gap-2">
+          <span class="text-[#E50914] font-black tracking-widest text-base sm:text-lg font-netflix flex items-center gap-1.5">
+            <span class="w-1.5 h-3.5 sm:h-4 bg-[#E50914] inline-block"></span> ESPECIAL ORIGINAL
+          </span>
+          <span class="text-zinc-400 text-xs">•</span>
+          <span class="text-[11px] sm:text-xs uppercase font-bold tracking-wider text-zinc-300">Teatro Municipal de Caracas • 16 de Diciembre de 2025</span>
+        </div>
+
+        <h1 class="text-4xl sm:text-6xl lg:text-7xl font-black font-netflix uppercase text-white leading-none tracking-wide drop-shadow-2xl">
+          CONCIERTO NAVIDEÑO “BICENTENARIO DE BOLIVIA”
+        </h1>
+
+        <div class="flex flex-wrap items-center gap-2 sm:gap-3 text-xs sm:text-base font-bold">
+          <span class="text-amber-400">Orquesta del Sistema Penitenciario Venezolano</span>
+          <span class="text-zinc-500">•</span>
+          <span class="text-white font-medium">Programa Académico Penitenciario</span>
+        </div>
+
+        <p class="text-xs sm:text-sm text-zinc-300 leading-relaxed font-normal max-w-2xl drop-shadow line-clamp-4">
+          Encuentro musical y coral de las orquestas y coros del Sistema del Programa Académico Penitenciario en el Teatro Municipal de Caracas, reuniendo repertorio navideño, música tradicional venezolana, aguinaldos y gaitas.
+        </p>
+
+        <div class="flex flex-wrap items-center gap-3 pt-2 sm:pt-3">
+          <a id="heroYoutubeBtn" href="https://www.youtube.com/watch?v=hWQ7nLqS33o&t=6546s" target="_blank" rel="noopener noreferrer" class="bg-white hover:bg-zinc-200 text-black font-black px-6 sm:px-9 py-3 sm:py-3.5 rounded text-xs sm:text-base flex items-center gap-2.5 sm:gap-3 transition hover:scale-105 active:scale-95 cursor-pointer shadow-2xl glow-red">
+            <i class="fa-solid fa-play text-sm sm:text-lg text-black"></i>
+            <span>Reproducir en YouTube</span>
+          </a>
+
+          <a href="#setlist" class="bg-zinc-500/40 hover:bg-zinc-500/60 text-white font-bold px-5 sm:px-8 py-3 sm:py-3.5 rounded text-xs sm:text-base flex items-center gap-2 backdrop-blur-sm transition active:scale-95 cursor-pointer">
+            <i class="fa-solid fa-list-ol text-sm sm:text-lg"></i>
+            <span>Ver Programa (24)</span>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="absolute bottom-6 sm:bottom-16 right-4 sm:right-8 lg:right-12 z-20 flex items-center gap-2.5 sm:gap-3">
+      <button onclick="alternarAudioHero()" id="btnAudioHero" class="w-9 h-9 sm:w-11 sm:h-11 rounded-full border border-white/30 bg-black/60 hover:bg-black text-white flex items-center justify-center transition active:scale-90 cursor-pointer" title="Activar / Silenciar sonido del banner">
+        <i id="iconoAudioHero" class="fa-solid fa-volume-xmark text-xs sm:text-sm"></i>
+      </button>
+      <div class="border-l-2 border-white/60 bg-black/60 backdrop-blur-sm px-2.5 sm:px-3.5 py-1 sm:py-1.5 text-[10px] sm:text-xs font-bold text-zinc-300">
+        Teatro Municipal • 16 Dic
+      </div>
+    </div>
+  </section>
+
+  <section id="setlist" class="py-8 sm:py-12 px-4 sm:px-8 lg:px-12 max-w-[1700px] mx-auto w-full space-y-5">
+    <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-b border-zinc-800 pb-3">
+      <div class="flex items-center gap-3">
+        <h2 class="text-lg sm:text-2xl font-bold text-white">Capítulos — Orden del Concierto</h2>
+        <span class="bg-[#E50914]/20 border border-[#E50914]/40 text-[#E50914] text-[10px] font-bold px-2 py-0.5 rounded uppercase tracking-wider">24 Segmentos</span>
+      </div>
+      <span class="text-xs text-zinc-400">Haz clic en cualquier segmento para abrir el momento en YouTube</span>
+    </div>
+
+    <div id="gridSetlistNetflix" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-2.5 sm:gap-3"></div>
+  </section>
+
+  <section id="resena" class="py-8 sm:py-12 px-4 sm:px-8 lg:px-12 max-w-[1700px] mx-auto w-full space-y-6">
+    <div class="flex items-center justify-between border-b border-zinc-800 pb-3">
+      <h2 class="text-lg sm:text-2xl font-bold text-white">Sobre el Concierto Navideño</h2>
+      <span class="text-xs text-amber-400 font-semibold">Caracas • 16 de Diciembre de 2025</span>
+    </div>
+
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-stretch bg-[#181818] border border-zinc-800 rounded-xl overflow-hidden p-5 sm:p-8">
+      <div class="lg:col-span-7 space-y-4 text-xs sm:text-sm text-zinc-300 leading-relaxed font-light flex flex-col justify-center">
+        <span class="text-[10px] uppercase font-bold text-[#E50914] tracking-widest">Orquestas y Coros del PAP</span>
+        <h3 class="text-lg sm:text-2xl font-bold text-white">Teatro Municipal de Caracas — “Bicentenario de Bolivia”</h3>
+        <p>
+          Presentación navideña del <strong>Sistema Penitenciario Venezolano</strong> en el <strong>Teatro Municipal de Caracas</strong> (16 de diciembre de 2025), articulada con el <strong>Programa Académico Penitenciario</strong> de El Sistema y el Ministerio del Poder Popular para el Servicio Penitenciario.
+        </p>
+        <p>
+          El programa reúne interpretaciones corales, aguinaldos, música llanera, tamborera, gaitas y participaciones de agrupaciones como la Orquesta del Internado Judicial de la Región Capital “Rodeo II y III” y la Orquesta Bicentenaria de Bolivia.
+        </p>
+      </div>
+
+      <div class="lg:col-span-5 bg-[#141414] border border-zinc-800/90 rounded-xl p-5 sm:p-6 flex flex-col justify-between space-y-4 text-xs">
+        <div class="space-y-2.5">
+          <span class="text-[10px] uppercase tracking-widest font-bold text-zinc-500 block">Ficha del Especial</span>
+          <div><span class="text-zinc-500 font-semibold block">Título:</span><span class="text-zinc-200">Concierto Navideño “Bicentenario de Bolivia”</span></div>
+          <div><span class="text-zinc-500 font-semibold block">Fecha:</span><span class="text-zinc-200">16 de Diciembre de 2025</span></div>
+          <div><span class="text-zinc-500 font-semibold block">Locación:</span><span class="text-zinc-200">Teatro Municipal de Caracas</span></div>
+        </div>
+        <a href="https://www.youtube.com/watch?v=hWQ7nLqS33o&t=6546s" target="_blank" rel="noopener noreferrer" class="w-full justify-center bg-[#E50914] hover:bg-red-700 text-white font-bold px-4 py-2.5 rounded text-xs transition flex items-center gap-2">
+          <i class="fa-brands fa-youtube"></i> Abrir en YouTube
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="border-t border-zinc-900 bg-black py-6 sm:py-8 text-center text-xs text-zinc-600">
+    <p>Concierto Navideño “Bicentenario de Bolivia” • 16 de Diciembre de 2025</p>
+    <p class="text-[11px] mt-1 text-zinc-700">&copy; 2025–2026 Proyecto Miranda • MPPSP y El Sistema (PAP).</p>
+  </footer>
+
+  <script>
+    const YOUTUBE_VIDEO_ID = "hWQ7nLqS33o";
+
+    const setlistConcierto = [
+      { tiempo: "00:00", titulo: "Apertura y Moderación — Patricia Peña", artista: "Teatro Municipal de Caracas", destacado: false },
+      { tiempo: "02:34", titulo: "Proyección Audiovisual de Gestión 2025 MPPSP", artista: "MPPSP", destacado: false },
+      { tiempo: "08:19", titulo: "Villancico de Navidad", artista: "Dir. María Cordero", destacado: false },
+      { tiempo: "18:08", titulo: "Niño Jesús Llanero", artista: "Dir. María Cordero", destacado: false },
+      { tiempo: "27:17", titulo: "Conticinio / Leudelio Mejías", artista: "Alexis Soto", destacado: false },
+      { tiempo: "31:17", titulo: "Preciosa Merideña / Ilan Chester", artista: "Yenifer Rodríguez", destacado: false },
+      { tiempo: "34:50", titulo: "Viajera del Río / Manuel Yánez", artista: "Katiuska Sánchez", destacado: false },
+      { tiempo: "38:14", titulo: "Mi Más Hermoso Motivo / Reynaldo Armas", artista: "José Castellano", destacado: false },
+      { tiempo: "42:16", titulo: "El Norte es una Quimera / Cecilia Todd", artista: "Wilmary Benavídez", destacado: false },
+      { tiempo: "46:45", titulo: "La Jornada", artista: "Dir. Carlos Alarcón", destacado: false },
+      { tiempo: "49:26", titulo: "Niño Lindo", artista: "Dir. Carlos Alarcón", destacado: false },
+      { tiempo: "55:01", titulo: "Soledad / Reynaldo Armas", artista: "Carmen Aranguren", destacado: false },
+      { tiempo: "01:01:35", titulo: "Moliendo Café / Hugo Blanco", artista: "Giordy Navas", destacado: false },
+      { tiempo: "01:06:45", titulo: "Anhelante / Gualberto Ibarreto", artista: "Alexandy Otoño", destacado: false },
+      { tiempo: "01:11:54", titulo: "Presagio / Gualberto Ibarreto", artista: "Carlos Rios", destacado: false },
+      { tiempo: "01:15:11", titulo: "Como No Voy a Decir / Luis Silva", artista: "Jhothan Castillo", destacado: false },
+      { tiempo: "01:20:55", titulo: "Tamborera", artista: "Dir. Cruz Monjes", destacado: false },
+      { tiempo: "01:26:50", titulo: "Popurrí de Gaitas", artista: "Dir. María Cordero", destacado: true },
+      { tiempo: "01:36:20", titulo: "Carrao / Reyna Lucero", artista: "Damarys Núñez", destacado: false },
+      { tiempo: "01:41:42", titulo: "Llanerisima / Luis Silva", artista: "Agustín Rosa", destacado: false },
+      { tiempo: "01:49:51", titulo: "Para Que Sepan Quién Soy / Scarlett Linares", artista: "Annie Molina", destacado: false },
+      { tiempo: "01:57:18", titulo: "La Realidad de Mi Patria", artista: "Casildo Cortés & Bartolo Belisario", destacado: false },
+      { tiempo: "02:05:23", titulo: "Mi Felicidad & Parrandón de Gaitas", artista: "Rodeo II y III • Dir. Germán Salazar", destacado: true },
+      { tiempo: "02:54:49", titulo: "Orquestas y Coros del PAP — Bicentenario de Bolivia", artista: "Sistema Penitenciario Venezolano", destacado: true }
+    ];
+
+    function tiempoASegundos(tiempoStr) {
+      const partes = tiempoStr.split(':').map(Number);
+      if (partes.length === 3) return (partes[0] * 3600) + (partes[1] * 60) + partes[2];
+      return (partes[0] * 60) + partes[1];
+    }
+
+    function renderSetlistNetflix() {
+      const contenedor = document.getElementById('gridSetlistNetflix');
+      if (!contenedor) return;
+
+      contenedor.innerHTML = setlistConcierto.map((item, index) => {
+        const segundos = tiempoASegundos(item.tiempo);
+        const urlDirecta = `https://www.youtube.com/watch?v=${YOUTUBE_VIDEO_ID}&t=${segundos}s`;
+        const numCapitulo = String(index + 1).padStart(2, '0');
+        const bordeClase = item.destacado
+          ? "border-amber-500/40 bg-gradient-to-br from-[#231f16] to-[#1a1a1a] hover:border-amber-400"
+          : "border-zinc-800/90 bg-[#181818] hover:border-[#E50914]/70 hover:bg-[#222222]";
+
+        return `
+          <a href="${urlDirecta}" target="_blank" rel="noopener noreferrer" class="group relative flex items-center gap-3.5 p-3 sm:p-3.5 rounded-lg border ${bordeClase} transition-all duration-300 hover:-translate-y-0.5 hover:shadow-xl cursor-pointer overflow-hidden">
+            <div class="w-9 h-9 sm:w-10 sm:h-10 rounded-md bg-black/60 border border-white/10 flex items-center justify-center shrink-0 relative overflow-hidden">
+              <span class="font-netflix text-xl sm:text-2xl text-zinc-500 group-hover:opacity-0 transition-opacity duration-200">${numCapitulo}</span>
+              <i class="fa-solid fa-play text-xs sm:text-sm text-[#E50914] absolute opacity-0 group-hover:opacity-100 scale-75 group-hover:scale-100 transition-all duration-200 pl-0.5"></i>
+            </div>
+            <div class="min-w-0 flex-1">
+              <div class="flex items-center justify-between gap-2">
+                <span class="text-[10px] font-mono font-bold px-1.5 py-0.5 rounded bg-black/70 text-zinc-300 border border-white/10">${item.tiempo}</span>
+                ${item.destacado ? `<span class="text-[9px] uppercase tracking-wider font-extrabold text-amber-400">Destacado</span>` : ''}
+              </div>
+              <h3 class="text-xs sm:text-sm font-bold text-white truncate mt-1 group-hover:text-[#E50914] transition-colors">${item.titulo}</h3>
+              <p class="text-[11px] font-medium truncate text-zinc-400">${item.artista}</p>
+            </div>
+          </a>
+        `;
+      }).join('');
+    }
+
+    const posiblesLogos = ['SISTEMA.png', 'sistema.png', 'EL-SISTEMA.png', 'el-sistema.png'];
+    let idxLogo = 0;
+    function probarLogosSistema(img) {
+      idxLogo++;
+      if (idxLogo < posiblesLogos.length) img.src = posiblesLogos[idxLogo];
+      else {
+        img.style.display = 'none';
+        const fb = document.getElementById('fb-sis');
+        if (fb) fb.classList.remove('hidden');
+      }
+    }
+
+    function alternarAudioHero() {
+      const vid = document.getElementById('heroVideo');
+      const icono = document.getElementById('iconoAudioHero');
+      if (!vid) return;
+      vid.muted = !vid.muted;
+      icono.className = vid.muted ? "fa-solid fa-volume-xmark text-white" : "fa-solid fa-volume-high text-white";
+    }
+
+    document.addEventListener('DOMContentLoaded', () => {
+      renderSetlistNetflix();
+      const heroVid = document.getElementById('heroVideo');
+      if (heroVid) {
+        heroVid.muted = true;
+        heroVid.defaultMuted = true;
+        heroVid.playsInline = true;
+        heroVid.play().catch(() => {});
+      }
+    });
+  </script>
+</body>
+</html>
