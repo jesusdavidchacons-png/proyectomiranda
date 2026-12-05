@@ -1,509 +1,215 @@
 <!DOCTYPE html>
-<html lang="es" class="scroll-smooth h-full bg-[#141414]">
+<html lang="es" class="scroll-smooth bg-[#111111]">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Proyecto Miranda — Trabajo, Educación y Reinserción Social | MPPSP</title>
 
-  <!-- ================= VISTA PREVIA PARA WHATSAPP Y REDES SOCIALES ================= -->
+  <!-- Vista Previa Redes Sociales -->
   <meta property="og:title" content="Proyecto Miranda — Trabajo, Educación y Reinserción Social">
-  <meta property="og:description" content="Programa del Ministerio del Poder Popular para el Servicio Penitenciario enfocado en producción de mobiliario escolar, textiles, educación y cultura.">
+  <meta property="og:description" content="Programa del Ministerio del Poder Popular para el Servicio Penitenciario enfocado en producción de mobiliario escolar, textiles, formación educativa y cultura.">
   <meta property="og:image" content="https://proyectomiranda.org/PORTADAWHATSAPP.jpg">
-  <meta property="og:image:secure_url" content="https://proyectomiranda.org/PORTADAWHATSAPP.jpg">
-  <meta property="og:image:type" content="image/jpeg">
-  <meta property="og:image:width" content="1200">
-  <meta property="og:image:height" content="630">
   <meta property="og:url" content="https://proyectomiranda.org/">
   <meta property="og:type" content="website">
 
-  <!-- Twitter / X Cards -->
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Proyecto Miranda — MPPSP">
-  <meta name="twitter:description" content="Producción de mobiliario escolar, textiles, formación educativa y conciertos por la paz.">
-  <meta name="twitter:image" content="https://proyectomiranda.org/PORTADAWHATSAPP.jpg">
-
-  <!-- Tailwind CSS CDN -->
   <script src="https://cdn.tailwindcss.com"></script>
-  <!-- Font Awesome 6 Icons -->
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
-  <!-- Google Fonts: Bebas Neue & Plus Jakarta Sans -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 
   <script>
     tailwind.config = {
       theme: {
         extend: {
           colors: {
-            netflixRed: '#E50914',
-            netflixBlack: '#141414',
-            netflixDark: '#181818',
-            netflixGray: '#2f2f2f'
+            surface: '#111111',
+            card: '#161616',
+            accent: '#E50914'
           },
           fontFamily: {
-            netflix: ['"Bebas Neue"', 'sans-serif'],
-            body: ['"Plus Jakarta Sans"', 'sans-serif']
+            display: ['"Bebas Neue"', 'sans-serif'],
+            sans: ['"Plus Jakarta Sans"', 'sans-serif']
           }
         }
       }
     }
   </script>
-
   <style>
     body {
       font-family: 'Plus Jakarta Sans', sans-serif;
-      background-color: #141414;
-      color: #ffffff;
+      background-color: #111111;
+      color: #f4f4f5;
       overflow-x: hidden;
     }
-    .font-netflix { font-family: 'Bebas Neue', sans-serif; letter-spacing: 0.04em; }
-
-    .custom-scrollbar::-webkit-scrollbar { width: 6px; height: 6px; }
-    .custom-scrollbar::-webkit-scrollbar-track { background: #141414; }
-    .custom-scrollbar::-webkit-scrollbar-thumb { background: #333333; border-radius: 9999px; }
-    .custom-scrollbar::-webkit-scrollbar-thumb:hover { background: #E50914; }
-
-    .glow-red {
-      box-shadow: 0 0 35px -5px rgba(229, 9, 20, 0.55);
-    }
+    .font-display { font-family: 'Bebas Neue', sans-serif; letter-spacing: 0.04em; }
   </style>
 </head>
-<body class="min-h-full flex flex-col justify-between selection:bg-[#E50914] selection:text-white">
+<body class="min-h-screen flex flex-col justify-between antialiased selection:bg-[#E50914] selection:text-white">
 
-  <!-- ================= NAVBAR TRANSLÚCIDA ================= -->
-  <header id="navbar" class="fixed top-0 left-0 right-0 z-40 transition-all duration-500 bg-gradient-to-b from-black/95 via-black/70 to-transparent backdrop-blur-[2px]">
-    <div class="max-w-[1700px] mx-auto px-4 sm:px-8 lg:px-12 h-16 sm:h-20 flex items-center justify-between">
-      
-      <div class="flex items-center gap-3 sm:gap-10">
-        <!-- Logos Institucionales -->
-        <div class="flex items-center gap-2.5 sm:gap-3.5">
-          <img 
-            id="logoDA" 
-            src="DA.png" 
-            alt="Ministerio del Poder Popular para el Servicio Penitenciario" 
-            class="h-8 sm:h-11 w-auto object-contain filter drop-shadow hover:scale-105 transition"
-            onerror="this.onerror=null; this.src='da.png';"
-          >
+  <!-- Barra Superior Minimalista -->
+  <header class="sticky top-0 z-30 bg-[#111111]/90 backdrop-blur-md border-b border-white/10">
+    <div class="max-w-6xl mx-auto px-5 sm:px-8 h-16 flex items-center justify-between">
+      <a href="#proyecto" class="flex items-center gap-3">
+        <img src="DA.png" alt="MPPSP" class="h-8 w-auto object-contain" onerror="this.style.display='none'">
+        <span class="font-display text-2xl tracking-wider text-white">PROYECTO MIRANDA</span>
+      </a>
 
-          <div class="h-5 sm:h-6 w-px bg-white/25"></div>
+      <nav class="hidden sm:flex items-center gap-7 text-xs uppercase tracking-widest text-zinc-400">
+        <a href="#proyecto" class="hover:text-white transition">El Programa</a>
+        <a href="#produccion" class="hover:text-white transition">Producción</a>
+        <a href="#conciertos" class="text-white font-semibold hover:text-[#E50914] transition">Conciertos</a>
+      </nav>
 
-          <div class="flex flex-col leading-none">
-            <span class="font-netflix text-xl sm:text-2xl tracking-wider text-white">PROYECTO MIRANDA</span>
-            <span class="text-[9px] sm:text-[10px] uppercase tracking-widest text-zinc-400 font-semibold">MPPSP • Venezuela</span>
-          </div>
-        </div>
-
-        <!-- Navegación Desktop -->
-        <nav class="hidden md:flex items-center gap-6 text-sm font-medium text-zinc-300">
-          <a href="#inicio" class="text-white font-bold hover:text-zinc-200 transition">Inicio</a>
-          <a href="#conciertos" class="hover:text-white transition flex items-center gap-1.5">
-            <span class="w-1.5 h-1.5 rounded-full bg-[#E50914]"></span> Conciertos
-          </a>
-          <a href="#programa" class="hover:text-white transition">El Programa</a>
-          <a href="#ejes" class="hover:text-white transition">Ejes Productivos</a>
-        </nav>
-      </div>
-
-      <!-- Acceso Directo Conciertos -->
-      <div class="flex items-center gap-3">
-        <a 
-          href="#conciertos" 
-          class="bg-[#E50914] hover:bg-red-700 text-white font-bold px-3.5 sm:px-4 py-1.5 sm:py-2 rounded text-xs uppercase tracking-wider transition active:scale-95 flex items-center gap-1.5 shadow-md"
-        >
-          <i class="fa-solid fa-play text-[10px]"></i>
-          <span>Conciertos en Vivo</span>
-        </a>
-      </div>
-
+      <a href="#conciertos" class="text-xs font-semibold px-3.5 py-1.5 rounded-full border border-white/15 hover:border-white/40 text-zinc-200 transition">
+        Especiales (4)
+      </a>
     </div>
   </header>
 
-  <!-- ================= HERO PRINCIPAL ================= -->
-  <section id="inicio" class="relative w-full min-h-[88vh] sm:min-h-[680px] flex items-end sm:items-center overflow-hidden isolate pt-24 pb-14 sm:py-28">
-    
-    <!-- Video ambiental en loop -->
-    <div class="absolute inset-0 w-full h-full z-0 overflow-hidden pointer-events-none">
-      <video 
-        id="heroVideo" 
-        autoplay 
-        muted 
-        loop 
-        playsinline 
-        webkit-playsinline 
-        preload="auto" 
-        class="w-full h-full object-cover opacity-40 scale-105"
-      >
-        <source src="portadageneral.mp4" type="video/mp4">
-        <source src="portadasinfonico.mp4" type="video/mp4">
-        <source src="concierto.mp4" type="video/mp4">
-      </video>
+  <main class="flex-1">
 
-      <!-- Capas cinematográficas -->
-      <div class="absolute inset-0 bg-[radial-gradient(circle_at_top_right,rgba(229,9,20,0.18),transparent_55%)]"></div>
-      <div class="absolute inset-0 bg-gradient-to-t from-[#141414] via-[#141414]/80 to-black/70 sm:hidden"></div>
-      <div class="absolute inset-0 bg-gradient-to-r from-[#141414] via-[#141414]/85 to-black/40 hidden sm:block"></div>
-      <div class="absolute inset-x-0 bottom-0 h-36 bg-gradient-to-t from-[#141414] to-transparent"></div>
-    </div>
-
-    <!-- Contenido Hero -->
-    <div class="relative max-w-[1700px] w-full mx-auto px-4 sm:px-8 lg:px-12 z-10">
-      <div class="max-w-3xl space-y-4 sm:space-y-5">
-        
-        <div class="flex flex-wrap items-center gap-2">
-          <span class="text-[#E50914] font-black tracking-widest text-sm sm:text-base font-netflix flex items-center gap-1.5">
-            <span class="w-1.5 h-3.5 sm:h-4 bg-[#E50914] inline-block"></span> MINISTERIO DEL PODER POPULAR PARA EL SERVICIO PENITENCIARIO
-          </span>
-        </div>
-
-        <h1 class="text-5xl sm:text-7xl lg:text-8xl font-black font-netflix uppercase text-white leading-[0.95] tracking-wide drop-shadow-2xl">
-          PROYECTO MIRANDA
-        </h1>
-
-        <div class="flex flex-wrap items-center gap-2 sm:gap-3 text-xs sm:text-base font-bold">
-          <span class="text-amber-400">Trabajo, Educación y Cultura</span>
-          <span class="text-zinc-600">•</span>
-          <span class="text-zinc-200 font-medium">Reinserción Social Productiva</span>
-          <span class="border border-zinc-600 text-zinc-300 text-[9px] sm:text-[10px] px-2 py-0.5 rounded font-mono uppercase">Venezuela</span>
-        </div>
-
-        <p class="text-xs sm:text-base text-zinc-300 leading-relaxed font-normal max-w-2xl">
-          Un programa integral de transformación humana y trabajo liberador en los centros penitenciarios del país, impulsando la producción de <strong>mobiliario escolar</strong> y <strong>textiles para escuelas</strong>, junto a la formación académica y grandes producciones musicales y culturales.
-        </p>
-
-        <!-- Botones Principales -->
-        <div class="flex flex-wrap items-center gap-3 pt-2">
-          <a 
-            href="#conciertos" 
-            class="bg-white hover:bg-zinc-200 text-black font-black px-6 sm:px-8 py-3 sm:py-3.5 rounded text-xs sm:text-base flex items-center gap-2.5 transition hover:scale-105 active:scale-95 shadow-2xl glow-red"
-          >
-            <i class="fa-solid fa-music text-sm sm:text-base text-[#E50914]"></i>
-            <span>Ver Conciertos en Vivo (2)</span>
-          </a>
-
-          <a 
-            href="#programa" 
-            class="bg-zinc-600/40 hover:bg-zinc-600/60 text-white font-bold px-5 sm:px-7 py-3 sm:py-3.5 rounded text-xs sm:text-base flex items-center gap-2 backdrop-blur-sm transition active:scale-95"
-          >
-            <i class="fa-solid fa-layer-group text-sm"></i>
-            <span>Conocer el Proyecto</span>
-          </a>
-        </div>
-
-      </div>
-    </div>
-  </section>
-
-  <!-- ================= SECCIÓN DESTACADA: CONCIERTOS EN VIVO ================= -->
-  <section id="conciertos" class="py-8 sm:py-14 px-4 sm:px-8 lg:px-12 max-w-[1700px] mx-auto w-full space-y-6">
-    <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-2 border-b border-zinc-800 pb-4">
-      <div>
-        <span class="text-[11px] uppercase tracking-widest font-bold text-[#E50914] block mb-1">
-          Cartelera Cultural • Programa Académico Penitenciario (PAP)
-        </span>
-        <h2 class="text-2xl sm:text-3xl font-bold text-white">
-          Conciertos & Especiales Musicales en Vivo
-        </h2>
-      </div>
-      <span class="text-xs text-zinc-400">
-        Selecciona un concierto para abrir el especial completo con repertorio interactivo
-      </span>
-    </div>
-
-    <!-- Grid de 2 Tarjetas Protagonistas -->
-    <div class="grid grid-cols-1 lg:grid-cols-2 gap-6 sm:gap-8">
-      
-      <!-- CONCIERTO 1: SALSA SINFÓNICA 2026 -->
-      <a 
-        href="salsasinfonica.html" 
-        class="group relative rounded-2xl overflow-hidden bg-[#181818] border border-zinc-800 hover:border-[#E50914] transition-all duration-500 hover:-translate-y-1 hover:shadow-2xl flex flex-col justify-between min-h-[380px] sm:min-h-[430px]"
-      >
-        <!-- Fondo Video Preview -->
-        <div class="absolute inset-0 z-0 overflow-hidden bg-black">
-          <video 
-            autoplay 
-            muted 
-            loop 
-            playsinline 
-            webkit-playsinline 
-            preload="metadata"
-            class="w-full h-full object-cover opacity-55 group-hover:scale-105 group-hover:opacity-75 transition-all duration-700"
-          >
-            <source src="portadasinfonico.mp4" type="video/mp4">
-          </video>
-          <div class="absolute inset-0 bg-gradient-to-t from-[#141414] via-[#141414]/75 to-black/30"></div>
-        </div>
-
-        <!-- Badges Superiores -->
-        <div class="relative z-10 p-5 sm:p-7 flex items-center justify-between gap-2">
-          <span class="bg-[#E50914] text-white text-[10px] font-extrabold uppercase tracking-wider px-2.5 py-1 rounded shadow">
-            Estreno • 07 Nov 2026
-          </span>
-          <span class="bg-black/70 backdrop-blur-md border border-white/15 text-zinc-200 text-[10px] font-mono px-2.5 py-1 rounded">
-            26 Temas • 4K UHD
-          </span>
-        </div>
-
-        <!-- Contenido Inferior -->
-        <div class="relative z-10 p-5 sm:p-7 space-y-3">
-          <div class="text-xs font-bold text-amber-400 uppercase tracking-wider">
-            Orquesta Penitenciaria INOF & Libertad Musical Rodeo III
-          </div>
-          
-          <h3 class="text-3xl sm:text-4xl font-netflix uppercase text-white tracking-wide leading-none group-hover:text-[#E50914] transition-colors">
-            Noche de Salsa Sinfónica
-          </h3>
-
-          <p class="text-xs sm:text-sm text-zinc-300 leading-relaxed line-clamp-3 font-light">
-            Histórico ensamble sinfónico grabado en vivo desde la Plaza El Venezolano de Caracas. Una noche de arreglos magistrales, salsa brava y gaita junto a El Sistema (PAP).
-          </p>
-
-          <div class="pt-2 flex items-center justify-between">
-            <span class="inline-flex items-center gap-2 bg-white text-black group-hover:bg-[#E50914] group-hover:text-white font-bold text-xs px-4 py-2.5 rounded transition-colors">
-              <i class="fa-solid fa-play"></i> Ver Especial
-            </span>
-            <span class="text-[11px] text-zinc-400 font-medium">
-              Plaza El Venezolano
-            </span>
-          </div>
-        </div>
-      </a>
-
-      <!-- CONCIERTO 2: CONCIERTO POR LA PAZ FT. BONNY CEPEDA -->
-      <a 
-        href="conciertoporlapaz.html" 
-        class="group relative rounded-2xl overflow-hidden bg-[#181818] border border-zinc-800 hover:border-amber-400 transition-all duration-500 hover:-translate-y-1 hover:shadow-2xl flex flex-col justify-between min-h-[380px] sm:min-h-[430px]"
-      >
-        <!-- Fondo Video Preview -->
-        <div class="absolute inset-0 z-0 overflow-hidden bg-black">
-          <video 
-            autoplay 
-            muted 
-            loop 
-            playsinline 
-            webkit-playsinline 
-            preload="metadata"
-            class="w-full h-full object-cover opacity-55 group-hover:scale-105 group-hover:opacity-75 transition-all duration-700"
-          >
-            <source src="concierto.mp4" type="video/mp4">
-            <source src="Concierto.mp4" type="video/mp4">
-          </video>
-          <div class="absolute inset-0 bg-gradient-to-t from-[#141414] via-[#141414]/75 to-black/30"></div>
-        </div>
-
-        <!-- Badges Superiores -->
-        <div class="relative z-10 p-5 sm:p-7 flex items-center justify-between gap-2">
-          <span class="bg-amber-500 text-black text-[10px] font-extrabold uppercase tracking-wider px-2.5 py-1 rounded shadow">
-            Especial • 13 Jun 2026
-          </span>
-          <span class="bg-black/70 backdrop-blur-md border border-white/15 text-zinc-200 text-[10px] font-mono px-2.5 py-1 rounded">
-            24 Temas • 4K UHD
-          </span>
-        </div>
-
-        <!-- Contenido Inferior -->
-        <div class="relative z-10 p-5 sm:p-7 space-y-3">
-          <div class="text-xs font-bold text-amber-400 uppercase tracking-wider">
-            Libertad Musical ft. Bonny Cepeda & Mery Tu Loba
-          </div>
-          
-          <h3 class="text-3xl sm:text-4xl font-netflix uppercase text-white tracking-wide leading-none group-hover:text-amber-400 transition-colors">
-            Concierto por la Paz 2026
-          </h3>
-
-          <p class="text-xs sm:text-sm text-zinc-300 leading-relaxed line-clamp-3 font-light">
-            31 músicos de la Orquesta Penitenciaria comparten escenario con el maestro Bonny Cepeda en la Plaza El Venezolano. Incluye setlist interactivo, reparto completo y ensayo en El Rodeo III.
-          </p>
-
-          <div class="pt-2 flex items-center justify-between">
-            <span class="inline-flex items-center gap-2 bg-white text-black group-hover:bg-amber-400 group-hover:text-black font-bold text-xs px-4 py-2.5 rounded transition-colors">
-              <i class="fa-solid fa-play"></i> Ver Especial
-            </span>
-            <span class="text-[11px] text-zinc-400 font-medium">
-              Plaza El Venezolano
-            </span>
-          </div>
-        </div>
-      </a>
-
-    </div>
-  </section>
-
-  <!-- ================= SECCIÓN: SOBRE EL PROYECTO MIRANDA ================= -->
-  <section id="programa" class="py-8 sm:py-14 px-4 sm:px-8 lg:px-12 max-w-[1700px] mx-auto w-full space-y-6">
-    <div class="flex items-center justify-between border-b border-zinc-800 pb-3">
-      <h2 class="text-xl sm:text-2xl font-bold text-white">
-        ¿Qué es el Proyecto Miranda?
-      </h2>
-      <span class="text-xs text-zinc-400 font-semibold">Reinserción Social & Producción Nacional</span>
-    </div>
-
-    <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 bg-[#181818] border border-zinc-800 rounded-2xl p-6 sm:p-8 items-center">
-      <div class="lg:col-span-7 space-y-4 text-xs sm:text-sm text-zinc-300 leading-relaxed font-light">
-        <span class="text-[10px] uppercase tracking-widest font-bold text-[#E50914] block">
-          Gestión Penitenciaria Transformadora
-        </span>
-        <h3 class="text-xl sm:text-2xl font-bold text-white">
-          Dignificación Humana a Través del Trabajo, el Estudio y el Arte
-        </h3>
-        <p>
-          El <strong>Proyecto Miranda</strong> es un programa estratégico impulsado por el <strong>Ministerio del Poder Popular para el Servicio Penitenciario</strong> diseñado para consolidar la reinserción social efectiva de los privados y privadas de libertad mediante la formación técnica, el trabajo productivo y el desarrollo cultural.
-        </p>
-        <p>
-          A través de talleres industriales equipados dentro de los centros penitenciarios, los participantes fabrican <strong>mobiliario escolar</strong> (pupitres, mesas y sillas) y confeccionan <strong>textiles y uniformes escolares</strong> destinados directamente al fortalecimiento del sistema educativo público venezolano.
-        </p>
-        <p>
-          Este modelo productivo se complementa con programas de escolaridad formal, capacitación en oficios y la excelencia artística del <strong>Programa Académico Penitenciario (PAP)</strong> junto a <strong>El Sistema</strong>, demostrando con hechos tangibles la capacidad de superación y aporte a la sociedad.
-        </p>
-      </div>
-
-      <!-- Indicadores / Pilares Clave -->
-      <div class="lg:col-span-5 grid grid-cols-2 gap-3 sm:gap-4">
-        <div class="bg-[#141414] border border-zinc-800/90 rounded-xl p-4 sm:p-5 space-y-1.5">
-          <i class="fa-solid fa-chair text-[#E50914] text-lg"></i>
-          <div class="font-netflix text-2xl sm:text-3xl text-white tracking-wide pt-1">MOBILIARIO</div>
-          <p class="text-[11px] text-zinc-400 leading-snug">Carpintería y herrería para dotación directa de escuelas y liceos.</p>
-        </div>
-
-        <div class="bg-[#141414] border border-zinc-800/90 rounded-xl p-4 sm:p-5 space-y-1.5">
-          <i class="fa-solid fa-shirt text-amber-400 text-lg"></i>
-          <div class="font-netflix text-2xl sm:text-3xl text-white tracking-wide pt-1">TEXTILES</div>
-          <p class="text-[11px] text-zinc-400 leading-snug">Talleres de corte y confección de uniformes y lencería escolar.</p>
-        </div>
-
-        <div class="bg-[#141414] border border-zinc-800/90 rounded-xl p-4 sm:p-5 space-y-1.5">
-          <i class="fa-solid fa-graduation-cap text-emerald-400 text-lg"></i>
-          <div class="font-netflix text-2xl sm:text-3xl text-white tracking-wide pt-1">EDUCACIÓN</div>
-          <p class="text-[11px] text-zinc-400 leading-snug">Alfabetización, bachillerato, formación universitaria y oficios.</p>
-        </div>
-
-        <div class="bg-[#141414] border border-zinc-800/90 rounded-xl p-4 sm:p-5 space-y-1.5">
-          <i class="fa-solid fa-guitar text-sky-400 text-lg"></i>
-          <div class="font-netflix text-2xl sm:text-3xl text-white tracking-wide pt-1">CULTURA</div>
-          <p class="text-[11px] text-zinc-400 leading-snug">Orquestas sinfónicas y populares en alianza con El Sistema.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ================= SECCIÓN: EJES DE ACCIÓN ================= -->
-  <section id="ejes" class="py-8 sm:py-14 px-4 sm:px-8 lg:px-12 max-w-[1700px] mx-auto w-full space-y-6">
-    <div class="flex items-center justify-between border-b border-zinc-800 pb-3">
-      <h2 class="text-xl sm:text-2xl font-bold text-white">
-        Áreas de Producción y Formación
-      </h2>
-      <span class="text-xs text-zinc-500">4 Líneas Estratégicas</span>
-    </div>
-
-    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
-      
-      <!-- Eje 1 -->
-      <div class="bg-[#181818] border border-zinc-800/90 hover:border-zinc-700 rounded-xl p-5 space-y-3 transition">
-        <div class="w-10 h-10 rounded-lg bg-[#E50914]/15 border border-[#E50914]/30 text-[#E50914] flex items-center justify-center">
-          <i class="fa-solid fa-hammer"></i>
-        </div>
-        <h3 class="text-base font-bold text-white">Producción de Mobiliario Escolar</h3>
-        <p class="text-xs text-zinc-400 leading-relaxed font-light">
-          Fabricación y recuperación de mesas-sillas, escritorios, pizarrones y estanterías en talleres socioproductivos penitenciarios para abastecer planteles educativos en todo el territorio nacional.
-        </p>
-      </div>
-
-      <!-- Eje 2 -->
-      <div class="bg-[#181818] border border-zinc-800/90 hover:border-zinc-700 rounded-xl p-5 space-y-3 transition">
-        <div class="w-10 h-10 rounded-lg bg-amber-500/15 border border-amber-500/30 text-amber-400 flex items-center justify-center">
-          <i class="fa-solid fa-scissors"></i>
-        </div>
-        <h3 class="text-base font-bold text-white">Manufactura Textil Escolar</h3>
-        <p class="text-xs text-zinc-400 leading-relaxed font-light">
-          Unidades textiles operadas por privados y privadas de libertad capacitados en patronaje y costura industrial, produciendo franelas, chemises, pantalones y bolsos escolares de alta durabilidad.
-        </p>
-      </div>
-
-      <!-- Eje 3 -->
-      <div class="bg-[#181818] border border-zinc-800/90 hover:border-zinc-700 rounded-xl p-5 space-y-3 transition">
-        <div class="w-10 h-10 rounded-lg bg-emerald-500/15 border border-emerald-500/30 text-emerald-400 flex items-center justify-center">
-          <i class="fa-solid fa-book-open"></i>
-        </div>
-        <h3 class="text-base font-bold text-white">Formación Educativa y Técnica</h3>
-        <p class="text-xs text-zinc-400 leading-relaxed font-light">
-          Acompañamiento pedagógico permanente que garantiza el derecho al estudio, certificación de saberes y aprendizaje de oficios productivos para una reinserción laboral sostenible.
-        </p>
-      </div>
-
-      <!-- Eje 4 -->
-      <div class="bg-[#181818] border border-zinc-800/90 hover:border-zinc-700 rounded-xl p-5 space-y-3 transition">
-        <div class="w-10 h-10 rounded-lg bg-sky-500/15 border border-sky-500/30 text-sky-400 flex items-center justify-center">
-          <i class="fa-solid fa-drum"></i>
-        </div>
-        <h3 class="text-base font-bold text-white">Cultura y Música Sinfónica</h3>
-        <p class="text-xs text-zinc-400 leading-relaxed font-light">
-          Núcleos orquestales y agrupaciones como la Orquesta Penitenciaria Libertad Musical y la Orquesta del INOF, llevando mensajes de paz y disciplina artística a escenarios públicos.
-        </p>
-      </div>
-
-    </div>
-  </section>
-
-  <!-- ================= ALIANZA INSTITUCIONAL ================= -->
-  <section class="py-10 sm:py-12 px-4 sm:px-8 lg:px-12 max-w-[1700px] mx-auto w-full border-t border-zinc-800">
-    <div class="max-w-4xl mx-auto text-center space-y-4">
-      <span class="text-[11px] sm:text-xs uppercase font-bold tracking-widest text-zinc-500">Articulación Institucional</span>
-      <h3 class="text-xl sm:text-2xl font-bold text-white">Ministerio del Poder Popular para el Servicio Penitenciario</h3>
-      <p class="text-xs sm:text-sm text-zinc-400 leading-relaxed font-light">
-        Impulsando políticas de transformación penitenciaria centradas en el estudio, el trabajo productivo y la cultura en alianza con el <strong>Programa Académico Penitenciario (PAP)</strong> de <strong>El Sistema</strong>.
+    <!-- Entrada Principal: Qué es Proyecto Miranda -->
+    <section id="proyecto" class="max-w-4xl mx-auto px-5 sm:px-8 pt-16 sm:pt-24 pb-14 sm:pb-20">
+      <p class="text-[11px] uppercase tracking-[0.2em] text-zinc-400 mb-4">
+        Ministerio del Poder Popular para el Servicio Penitenciario
       </p>
 
-      <div class="flex items-center justify-center gap-6 sm:gap-8 pt-2 opacity-85 hover:opacity-100 transition">
-        <img 
-          src="DA.png" 
-          alt="Servicio Penitenciario" 
-          class="h-8 sm:h-11 w-auto object-contain"
-          onerror="this.onerror=null; this.src='da.png';"
-        >
-        <span class="text-zinc-600">•</span>
-        <img 
-          src="SISTEMA.png" 
-          alt="El Sistema" 
-          class="h-8 sm:h-11 w-auto object-contain"
-          onerror="probarLogosSistema(this)"
-        >
-        <span id="fb-sis" class="hidden text-xs uppercase tracking-widest font-black text-[#E50914]">EL SISTEMA</span>
-      </div>
-    </div>
-  </section>
+      <h1 class="font-display text-5xl sm:text-7xl text-white leading-[0.96] mb-6">
+        TRABAJO, EDUCACIÓN Y REINSERCIÓN SOCIAL
+      </h1>
 
-  <!-- ================= PIE DE PÁGINA ================= -->
-  <footer class="border-t border-zinc-900 bg-black py-6 sm:py-8 text-center text-xs text-zinc-600">
-    <p>Proyecto Miranda • Programa de Trabajo, Educación y Reinserción Social</p>
-    <p class="text-[11px] mt-1 text-zinc-700">&copy; 2026 Ministerio del Poder Popular para el Servicio Penitenciario (MPPSP). Todos los derechos reservados.</p>
+      <div class="space-y-4 text-sm sm:text-base text-zinc-300 leading-relaxed font-light max-w-3xl">
+        <p>
+          <strong class="text-white font-semibold">Proyecto Miranda</strong> es un programa de trabajo y reinserción social desarrollado en los centros penitenciarios de Venezuela, orientado a transformar la experiencia de privación de libertad en capacitación técnica, aporte productivo y reconstrucción del proyecto de vida.
+        </p>
+        <p>
+          Su eje productivo se concentra en la fabricación de <strong class="text-white font-medium">mobiliario escolar</strong> y <strong class="text-white font-medium">textiles para escuelas</strong> destinados a fortalecer los centros educativos, acompañado de programas <strong class="text-white font-medium">educativos</strong> y <strong class="text-white font-medium">culturales</strong> que articulan disciplina, oficio y expresión artística.
+        </p>
+      </div>
+    </section>
+
+    <!-- Ejes del Programa -->
+    <section id="produccion" class="max-w-6xl mx-auto px-5 sm:px-8 py-12 border-t border-white/10">
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+        <div class="border-l border-white/15 pl-4 space-y-1.5">
+          <span class="text-[11px] uppercase tracking-widest text-zinc-500">01 / Producción</span>
+          <h2 class="text-base font-semibold text-white">Mobiliario Escolar</h2>
+          <p class="text-xs text-zinc-400 leading-relaxed font-light">
+            Elaboración y recuperación de pupitres, mesas y piezas escolares en talleres productivos penitenciarios.
+          </p>
+        </div>
+
+        <div class="border-l border-white/15 pl-4 space-y-1.5">
+          <span class="text-[11px] uppercase tracking-widest text-zinc-500">02 / Manufactura</span>
+          <h2 class="text-base font-semibold text-white">Textiles Escolares</h2>
+          <p class="text-xs text-zinc-400 leading-relaxed font-light">
+            Confección de uniformes y piezas textiles para escuelas mediante formación en costura y oficio.
+          </p>
+        </div>
+
+        <div class="border-l border-white/15 pl-4 space-y-1.5">
+          <span class="text-[11px] uppercase tracking-widest text-zinc-500">03 / Formación</span>
+          <h2 class="text-base font-semibold text-white">Actividades Educativas</h2>
+          <p class="text-xs text-zinc-400 leading-relaxed font-light">
+            Continuidad académica, certificación de saberes y capacitación orientada a la reinserción social.
+          </p>
+        </div>
+
+        <div class="border-l border-white/15 pl-4 space-y-1.5">
+          <span class="text-[11px] uppercase tracking-widest text-zinc-500">04 / Cultura</span>
+          <h2 class="text-base font-semibold text-white">Música y Cultura</h2>
+          <p class="text-xs text-zinc-400 leading-relaxed font-light">
+            Orquestas y presentaciones en vivo junto al Programa Académico Penitenciario de El Sistema.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Acceso a los Conciertos (Estilo Cartelera) -->
+    <section id="conciertos" class="max-w-6xl mx-auto px-5 sm:px-8 py-14 sm:py-20 border-t border-white/10 space-y-8">
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-2">
+        <div>
+          <p class="text-[11px] uppercase tracking-[0.2em] text-[#E50914] font-semibold mb-1">
+            Registro Audiovisual
+          </p>
+          <h2 class="font-display text-3xl sm:text-5xl text-white">
+            CONCIERTOS EN VIVO
+          </h2>
+        </div>
+        <p class="text-xs text-zinc-400">
+          Selecciona una producción para ver su repertorio y detalles
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+        <a href="salsasinfonica.html" class="group bg-[#161616] hover:bg-[#1c1c1c] border border-white/10 hover:border-white/30 rounded-xl p-5 flex items-center justify-between gap-4 transition">
+          <div class="space-y-1">
+            <span class="text-[10px] uppercase tracking-widest text-zinc-400">07 Nov 2026 • Plaza El Venezolano</span>
+            <h3 class="text-base sm:text-lg font-bold text-white group-hover:text-[#E50914] transition">
+              Noche de Salsa Sinfónica
+            </h3>
+            <p class="text-xs text-zinc-400 font-light">
+              Orquesta Penitenciaria INOF y Libertad Musical Rodeo III • 26 temas
+            </p>
+          </div>
+          <span class="w-9 h-9 rounded-full bg-white/10 group-hover:bg-[#E50914] text-white flex items-center justify-center shrink-0 transition">
+            <i class="fa-solid fa-play text-xs pl-0.5"></i>
+          </span>
+        </a>
+
+        <a href="conciertoporlapaz.html" class="group bg-[#161616] hover:bg-[#1c1c1c] border border-white/10 hover:border-white/30 rounded-xl p-5 flex items-center justify-between gap-4 transition">
+          <div class="space-y-1">
+            <span class="text-[10px] uppercase tracking-widest text-zinc-400">13 Jun 2026 • Plaza El Venezolano</span>
+            <h3 class="text-base sm:text-lg font-bold text-white group-hover:text-[#E50914] transition">
+              Concierto por la Paz ft. Bonny Cepeda
+            </h3>
+            <p class="text-xs text-zinc-400 font-light">
+              Libertad Musical • 24 temas y reparto musical
+            </p>
+          </div>
+          <span class="w-9 h-9 rounded-full bg-white/10 group-hover:bg-[#E50914] text-white flex items-center justify-center shrink-0 transition">
+            <i class="fa-solid fa-play text-xs pl-0.5"></i>
+          </span>
+        </a>
+
+        <a href="minima.html" class="group bg-[#161616] hover:bg-[#1c1c1c] border border-white/10 hover:border-white/30 rounded-xl p-5 flex items-center justify-between gap-4 transition">
+          <div class="space-y-1">
+            <span class="text-[10px] uppercase tracking-widest text-zinc-400">30 May 2026 • Plaza El Venezolano</span>
+            <h3 class="text-base sm:text-lg font-bold text-white group-hover:text-[#E50914] transition">
+              Orquesta Penitenciaria Mínima de Carabobo
+            </h3>
+            <p class="text-xs text-zinc-400 font-light">
+              Orquesta “Somos Latino” • Concierto por la Paz
+            </p>
+          </div>
+          <span class="w-9 h-9 rounded-full bg-white/10 group-hover:bg-[#E50914] text-white flex items-center justify-center shrink-0 transition">
+            <i class="fa-solid fa-play text-xs pl-0.5"></i>
+          </span>
+        </a>
+
+        <a href="navideno.html" class="group bg-[#161616] hover:bg-[#1c1c1c] border border-white/10 hover:border-white/30 rounded-xl p-5 flex items-center justify-between gap-4 transition">
+          <div class="space-y-1">
+            <span class="text-[10px] uppercase tracking-widest text-zinc-400">16 Dic 2025 • Teatro Municipal de Caracas</span>
+            <h3 class="text-base sm:text-lg font-bold text-white group-hover:text-[#E50914] transition">
+              Concierto Navideño “Bicentenario de Bolivia”
+            </h3>
+            <p class="text-xs text-zinc-400 font-light">
+              Sistema Penitenciario Venezolano • 24 segmentos
+            </p>
+          </div>
+          <span class="w-9 h-9 rounded-full bg-white/10 group-hover:bg-[#E50914] text-white flex items-center justify-center shrink-0 transition">
+            <i class="fa-solid fa-play text-xs pl-0.5"></i>
+          </span>
+        </a>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="border-t border-white/10 py-7 px-5 sm:px-8 text-center text-xs text-zinc-500">
+    <p>Proyecto Miranda • Ministerio del Poder Popular para el Servicio Penitenciario</p>
   </footer>
 
-  <!-- ================= SCRIPTS ================= -->
-  <script>
-    const posiblesLogos = ['SISTEMA.png', 'sistema.png', 'EL-SISTEMA.png', 'el-sistema.png'];
-    let idxLogo = 0;
-    function probarLogosSistema(img) {
-      idxLogo++;
-      if (idxLogo < posiblesLogos.length) {
-        img.src = posiblesLogos[idxLogo];
-      } else {
-        img.style.display = 'none';
-        const fb = document.getElementById('fb-sis');
-        if (fb) fb.classList.remove('hidden');
-      }
-    }
-
-    document.addEventListener('DOMContentLoaded', () => {
-      document.querySelectorAll('video').forEach(vid => {
-        vid.muted = true;
-        vid.defaultMuted = true;
-        vid.playsInline = true;
-        const p = vid.play();
-        if (p !== undefined) {
-          p.catch(() => {});
-        }
-      });
-    });
-  </script>
 </body>
 </html>
