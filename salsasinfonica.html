@@ -8,19 +8,19 @@
   <!-- ================= VISTA PREVIA PARA WHATSAPP Y REDES SOCIALES ================= -->
   <meta property="og:title" content="Orquesta Penitenciaria INOF y Libertad Musical Rodeo III — Noche de Salsa Sinfónica 2026">
   <meta property="og:description" content="Histórica presentación en vivo desde la Plaza El Venezolano, Caracas. Orquesta Penitenciaria del INOF y Libertad Musical de Rodeo III en 4K Ultra HD.">
-  <meta property="og:image" content="https://barbariestudios.com/PORTADAWHATSAPP.jpg">
-  <meta property="og:image:secure_url" content="https://barbariestudios.com/PORTADAWHATSAPP.jpg">
+  <meta property="og:image" content="https://proyectomiranda.org/PORTADAWHATSAPP.jpg">
+  <meta property="og:image:secure_url" content="https://proyectomiranda.org/PORTADAWHATSAPP.jpg">
   <meta property="og:image:type" content="image/jpeg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:url" content="https://barbariestudios.com/nochedesalsasinfonica.html">
+  <meta property="og:url" content="https://proyectomiranda.org/salsasinfonica.html">
   <meta property="og:type" content="website">
 
   <!-- Twitter / X Cards -->
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Orquesta Penitenciaria INOF y Libertad Musical Rodeo III — Noche de Salsa Sinfónica 2026">
   <meta name="twitter:description" content="Histórica presentación en vivo desde la Plaza El Venezolano, Caracas. Concierto por la Paz 2026.">
-  <meta name="twitter:image" content="https://barbariestudios.com/PORTADAWHATSAPP.jpg">
+  <meta name="twitter:image" content="https://proyectomiranda.org/PORTADAWHATSAPP.jpg">
 
   <!-- Tailwind CSS CDN -->
   <script src="https://cdn.tailwindcss.com"></script>
@@ -78,6 +78,13 @@
       
       <div class="flex items-center gap-3 sm:gap-10">
         <div class="flex items-center gap-2 sm:gap-3">
+          <a href="index.html" class="flex items-center gap-2 text-xs sm:text-sm font-bold text-zinc-200 hover:text-white transition pr-1">
+            <i class="fa-solid fa-arrow-left text-xs"></i>
+            <span class="hidden sm:inline">Proyecto Miranda</span>
+          </a>
+
+          <div class="h-5 sm:h-6 w-px bg-white/25"></div>
+
           <img 
             id="logoSistema" 
             src="SISTEMA.png" 
@@ -107,10 +114,9 @@
       </div>
 
       <div class="flex items-center gap-3">
-        <!-- REEMPLAZA el href con el enlace de YouTube del nuevo concierto -->
         <a 
           id="navYoutubeBtn"
-          href="https://www.youtube.com/watch?v=TU_VIDEO_ID_AQUI&vq=hd2160" 
+          href="https://www.youtube.com/watch?v=q36Zt52PakY&vq=hd2160" 
           target="_blank" 
           rel="noopener noreferrer" 
           class="bg-[#E50914] hover:bg-red-700 text-white font-bold px-3.5 sm:px-4 py-1.5 sm:py-2 rounded text-xs uppercase tracking-wider transition active:scale-95 flex items-center gap-1.5 shadow-md"
@@ -180,10 +186,9 @@
         <!-- BOTONES DE ACCIÓN NETFLIX -->
         <div class="flex flex-wrap items-center gap-3 pt-2 sm:pt-3">
           
-          <!-- REEMPLAZA el href con el enlace de YouTube del nuevo concierto -->
           <a 
             id="heroYoutubeBtn"
-            href="https://www.youtube.com/watch?v=TU_VIDEO_ID_AQUI&vq=hd2160" 
+            href="https://www.youtube.com/watch?v=q36Zt52PakY&vq=hd2160" 
             target="_blank" 
             rel="noopener noreferrer" 
             class="bg-white hover:bg-zinc-200 text-black font-black px-6 sm:px-9 py-3 sm:py-3.5 rounded text-xs sm:text-base flex items-center gap-2.5 sm:gap-3 transition hover:scale-105 active:scale-95 cursor-pointer shadow-2xl glow-red"
@@ -238,7 +243,7 @@
     <div id="gridSetlistNetflix" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-2.5 sm:gap-3"></div>
   </section>
 
-  <!-- ================= FILA 1: SINOPSIS Y CRÓNICA DEL CONCIERTO (SIN MAKING OFF) ================= -->
+  <!-- ================= FILA 1: SINOPSIS Y CRÓNICA DEL CONCIERTO ================= -->
   <section id="resena" class="py-8 sm:py-12 px-4 sm:px-8 lg:px-12 max-w-[1700px] mx-auto w-full space-y-6">
     <div class="flex items-center justify-between border-b border-zinc-800 pb-3">
       <h2 class="text-lg sm:text-2xl font-bold text-white">
@@ -302,7 +307,7 @@
         <div class="pt-3 border-t border-zinc-800 flex flex-wrap items-center gap-3">
           <a 
             id="cardYoutubeBtn"
-            href="https://www.youtube.com/watch?v=TU_VIDEO_ID_AQUI&vq=hd2160" 
+            href="https://www.youtube.com/watch?v=q36Zt52PakY&vq=hd2160" 
             target="_blank" 
             rel="noopener noreferrer" 
             class="w-full justify-center bg-[#E50914] hover:bg-red-700 text-white font-bold px-4 py-2.5 rounded text-xs transition flex items-center gap-2 cursor-pointer shadow-lg"
@@ -350,8 +355,8 @@
 
   <!-- ================= SCRIPTS ================= -->
   <script>
-    // ID DEL VIDEO EN YOUTUBE (Solo cambia este valor cuando tengas el enlace definitivo)
-    const YOUTUBE_VIDEO_ID = "TU_VIDEO_ID_AQUI";
+    // ID DEL VIDEO EN YOUTUBE
+    const YOUTUBE_VIDEO_ID = "q36Zt52PakY";
 
     // SETLIST / CAPÍTULOS DEL CONCIERTO (NOCHE DE SALSA SINFÓNICA 2026)
     const setlistConcierto = [
